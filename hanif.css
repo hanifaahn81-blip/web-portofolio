@@ -1,15 +1,122 @@
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color:black;
-    color:white;
+    background-color: black;
+    color: white;
     font-family: Arial, sans-serif;
     text-align: center;
-    padding-top: 50px;
 }
+
+/* NAVBAR */
+header {
+    background-color: #111;
+    padding: 20px 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: aqua;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: aqua;
+}
+
+/* HOME */
+#home {
+    padding: 100px 20px;
+}
+
 h1 {
-    color:aqua;
+    color: aqua;
     font-size: 48px;
+    margin-bottom: 15px;
 }
+
+#home h2 {
+    margin-bottom: 20px;
+}
+
 p {
-    color:aqua;
+    color: aqua;
     font-size: 18px;
+    line-height: 1.7;
+}
+
+/* TOMBOL */
+#home a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: aqua;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* BAGIAN LAINNYA */
+section {
+    padding: 60px 20px;
+}
+
+section h2 {
+    color: aqua;
+    margin-bottom: 25px;
+}
+
+/* SKILLS */
+#skills ul {
+    list-style: none;
+}
+
+#skills li {
+    margin: 12px;
+    padding: 12px;
+    background-color: #222;
+    border-radius: 8px;
+}
+
+/* PROJECTS */
+#projects div {
+    background-color: #222;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+#projects h3 {
+    color: aqua;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    padding: 20px;
 }
